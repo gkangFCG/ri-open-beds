@@ -1,8 +1,8 @@
 # Collection status
 
-- Last checked: 2026-11-30 07:16 ET
-- Day 47 of 90 saved (beds 51, recovery_housing 63 rows).
-- Days collected: **47 of 90**
-- First day: 2026-10-14 | Latest day: 2026-11-30
+- Last checked: 2026-12-01 06:52 ET
+- Day 48 of 90 saved (beds 51, recovery_housing 63 rows).
+- Days collected: **48 of 90**
+- First day: 2026-10-14 | Latest day: 2026-12-01
 - Missed days: 2026-11-10
 - Data source: BHDDH Provider Portal (https://ribhddh.my.site.com/ProviderPortal/s/availability). Days before the switch came from the old ribhopenbeds.org feed (source = old_site).
